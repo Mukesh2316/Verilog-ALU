@@ -99,13 +99,13 @@ begin
 			flag_zero=(result==0);
 			flag_sign=(result[len-1]==1);
 		end
-	else if(op_code==5'h0E || op_code==5'h0F)		//if we perform comparision or input an invalid op_code
+	else if(op_code==5'h0E || op_code==5'h0F)		//if we perform comparision 
 		begin
 			{flag_eq,flag_gt,flag_lt}={eq,gt,lt};
 		end
 			
 			
-	if(op_code<=5'h06) //if we perform any opertion other than arithmetic calculations
+	if(op_code<=5'h06) //if we perform arithmetic operation
 		begin
 			{flag_carry,flag_overflow}={carry,overflow};
 		end
