@@ -99,7 +99,7 @@ begin
 			flag_zero=(result==0);
 			flag_sign=(result[len-1]==1);
 		end
-	else if(op_code==5'h0E || op_code==5'h0F)		//if we perform comparision 
+	else if(op_code==5'h0E || op_code==5'h0F)	//if we perform comparision 
 		begin
 			{flag_eq,flag_gt,flag_lt}={eq,gt,lt};
 		end
